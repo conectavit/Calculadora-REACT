@@ -300,6 +300,8 @@ for (const v of VIDEOS) {
   cta.text = "Se inscreve no *canal*!";
   cta.sub = CTA_FINAL[v.id];
 }
+// Segunda leva (11–20), já com like e chamada final próprios.
+VIDEOS.push(...(typeof VIDEOS2 !== "undefined" ? VIDEOS2 : require("./data2.js").VIDEOS2));
 
 // Duração automática de cada cena pelo tamanho do texto (tempo de leitura).
 function sceneDuration(c) {

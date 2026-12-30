@@ -93,8 +93,10 @@
   <div id="top"><div id="bars"></div><div id="badge"><b></b>VOCÊ SABIA? <span id="num"></span></div></div>
 </div>
 <script src="voz/durs.js"></script>
+<script src="data2.js"></script>
 <script src="data.js"></script>
 <script src="art.js"></script>
+<script src="art2.js"></script>
 <script>
 const qs = new URLSearchParams(location.search);
 const V = VIDEOS.find(v => v.id == (qs.get("v") || 1));
@@ -105,6 +107,7 @@ const stage = document.getElementById("stage");
 stage.style.setProperty("--a", V.tema.a); stage.style.setProperty("--b", V.tema.b);
 stage.style.setProperty("--acc", V.tema.acc); stage.style.setProperty("--acc2", V.tema.acc2);
 document.getElementById("num").textContent = "#" + String(V.id).padStart(2, "0");
+if (V.id > 10) document.getElementById("badge").insertAdjacentHTML("beforeend", `<i style="font-style:normal;opacity:.75;font-weight:700">· ${HANDLE}</i>`);
 
 // ---------- helpers
 const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
@@ -191,7 +194,7 @@ function buildScene(c) {
   } else if (c.t === "cta") {
     const wd = words(c.text, 0.15, 0.09);
     h += `<div class="txt"><div class="h">${wd.html}</div>${c.sub ? `<div class="sub" data-in="${(wd.end + 0.1).toFixed(2)}" data-fx="up">${c.sub}</div>` : ""}</div>`;
-    h += `<div class="btn" data-in="${(wd.end + 0.4).toFixed(2)}" data-fx="pop"><span data-a="pulse:0.05:2.4:0" style="display:inline-block">🔔 INSCREVA-SE</span></div>`;
+    h += `<div class="btn" data-in="${(wd.end + 0.4).toFixed(2)}" data-fx="pop"><span data-a="pulse:0.05:2.4:0" style="display:inline-block">${V.id > 10 ? "➕ SEGUIR " + HANDLE : "🔔 INSCREVA-SE"}</span></div>`;
     h += `<div class="hand" data-in="${(wd.end + 0.8).toFixed(2)}" data-fx="up"><span data-a="tap" style="display:inline-block">👆</span></div>`;
     h += `<div class="icons">${["❤️", "💬", "🔁", "🔖"].map((e, i) => `<span data-in="${(wd.end + 1.0 + i * 0.12).toFixed(2)}" data-fx="pop" style="display:inline-block">${e}</span>`).join("")}</div>`;
   }

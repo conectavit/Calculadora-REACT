@@ -1,4 +1,4 @@
-# 10 vídeos de curiosidade: roteiros e textos de postagem
+# 20 vídeos de curiosidade: roteiros e textos de postagem
 
 Formato: vertical 1080×1920, 30 fps, de 37 a 54 s, **com narração** (voz neural pt-BR "Antonio"), trilha original e efeitos sonoros.
 Prontos para Reels, TikTok e Shorts. Cada pasta em `saida/` tem o **.mp4**, a **capa.jpg** (thumbnail) e as **imagens/** de cada cena (servem também para carrossel).
@@ -264,6 +264,255 @@ Depois alterne bichos (#02, #03, #04, #10) com ciência e história (#06, #07, #
 **Fontes:**
 - https://www.livescience.com/why-wombats-have-cubed-poop.html
 - https://newatlas.com/biology/square-wombat-poo-method-replicated
+
+---
+
+## #11: Seu corpo brilha no escuro
+
+**Arquivo:** `saida/11-corpo-brilha/11-corpo-brilha.mp4` · **Duração:** 44 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.5 s | Seu corpo brilha no escuro… de verdade | Seu corpo brilha no escuro. De verdade. |
+| 2 | 4.5–8.6 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Já deixa o seu like aí, que esse é bizarro! |
+| 3 | 8.6–16.5 s | Em 2009, cientistas japoneses filmaram pessoas no escuro total _(com uma câmera capaz de captar um único fóton)_ | Em 2009, cientistas japoneses filmaram pessoas no escuro total, com uma câmera capaz de captar um único fóton. |
+| 4 | 16.5–21.3 s | **1.000x** mais fraco _(do que o seu olho consegue enxergar)_ | O brilho é mil vezes mais fraco do que o seu olho consegue enxergar. |
+| 5 | 21.3–26.0 s | O brilho é mais forte no rosto _(principalmente nas bochechas)_ | E ele é mais forte no rosto, principalmente nas bochechas. |
+| 6 | 26.0–31.8 s | E muda durante o dia: mais fraco às 10h, mais forte às 16h | Ele muda durante o dia: é mais fraco às dez da manhã e mais forte às quatro da tarde. |
+| 7 | 31.8–38.0 s | Não é calor: vem de reações químicas nas células _(ligadas ao metabolismo)_ | E não é calor: vem de reações químicas nas células, ligadas ao metabolismo. |
+| 8 | 38.0–44.4 s | Segue o @sinapoteca! _(E comenta ✨ se você não sabia disso)_ | Segue o perfil Sinapoteca e comenta se você não sabia disso! |
+
+**Legenda:** ✨ Seu corpo brilha no escuro! A luz é fraca demais pro olho, mas uma câmera japonesa conseguiu filmar. Sabia disso? 👇
+
+**Hashtags:** #curiosidades #vocesabia #corpohumano #ciencia #fatos
+
+**Fontes:**
+- https://pubmed.ncbi.nlm.nih.gov/19606225/
+- https://www.livescience.com/7799-strange-humans-glow-visible-light.html
+
+---
+
+## #12: O lago que "transforma" animais em pedra
+
+**Arquivo:** `saida/12-lago-natron/12-lago-natron.mp4` · **Duração:** 47 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.1 s | Existe um lago que "transforma" animais em estátuas | Existe um lago que transforma animais em estátuas. |
+| 2 | 4.1–8.1 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Antes de continuar, já deixa o seu like! |
+| 3 | 8.1–15.2 s | É o lago Natron, na Tanzânia _(às vezes a água fica vermelho-sangue por causa de micróbios)_ | É o lago Natron, na Tanzânia. Às vezes a água fica vermelho-sangue por causa de micróbios. |
+| 4 | 15.2–22.2 s | **pH 10,5** quase como amônia _(e a água pode passar de 60 °C)_ | O pH chega a 10 e meio, quase como amônia. E a água pode passar de 60 graus. |
+| 5 | 22.2–28.2 s | Animais que morrem ali ficam calcificados _(os sais da água secam e preservam os corpos)_ | Animais que morrem ali ficam calcificados: os sais secam e preservam os corpos. |
+| 6 | 28.2–34.9 s | Mas tem pegadinha: nas fotos famosas, os animais foram posados _(o fotógrafo recolheu os corpos e montou as cenas)_ | Mas tem uma pegadinha: nas fotos famosas, o fotógrafo recolheu os corpos e posou os animais. |
+| 7 | 34.9–39.9 s | E é ali o principal berçário dos flamingos-pequenos _(eles fazem ninho nas ilhas de sal)_ | E mesmo assim, é ali o principal berçário dos flamingos-pequenos. |
+| 8 | 39.9–46.7 s | Segue o @sinapoteca! _(E comenta: você visitaria esse lago? 🦩)_ | Segue o perfil Sinapoteca e comenta: você visitaria esse lago? |
+
+**Legenda:** 🦩 O lago que "transforma" animais em estátuas existe, mas as fotos famosas têm uma pegadinha. Você visitaria? 👇
+
+**Hashtags:** #curiosidades #vocesabia #natureza #africa #fatos
+
+**Fontes:**
+- https://www.livescience.com/planet-earth/geology/lake-natron-the-caustic-blood-red-lake-in-tanzania-that-turns-animals-to-stone
+- https://www.nationalgeographic.com/science/article/lake-that-turns-animals-to-stone-not-so-deadly-as-photos-suggest
+
+---
+
+## #13: O soco mais rápido do oceano
+
+**Arquivo:** `saida/13-camarao-louva-a-deus/13-camarao-louva-a-deus.mp4` · **Duração:** 41 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.4 s | Esse camarão dá socos com aceleração de bala de revólver | Esse camarão dá socos com aceleração de bala de revólver. |
+| 2 | 4.4–8.9 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Deixa o seu like pra ajudar a trazer mais curiosidades! |
+| 3 | 8.9–14.3 s | É o camarão-louva-a-deus _(um crustáceo colorido dos recifes de coral)_ | É o camarão-louva-a-deus, um crustáceo colorido dos recifes de coral. |
+| 4 | 14.3–19.3 s | **80 km/h** em 3 milésimos de segundo _(mais rápido que um piscar de olhos)_ | O golpe chega a 80 quilômetros por hora em 3 milésimos de segundo. |
+| 5 | 19.3–24.6 s | O golpe é tão rápido que forma bolhas que estouram com flash de luz _(é a chamada cavitação)_ | É tão rápido que forma bolhas na água, que estouram com um flash de luz. |
+| 6 | 24.6–28.5 s | Há relatos dele quebrando o vidro do aquário | E há relatos dele quebrando o vidro do aquário! |
+| 7 | 28.5–34.9 s | **12** tipos de receptores de cor _(nós temos só 3)_ | Ele ainda tem pelo menos 12 tipos de receptores de cor. Nós temos só três. |
+| 8 | 34.9–41.4 s | Segue o @sinapoteca! _(E comenta 🥊 se você quer a parte 2)_ | Segue o perfil Sinapoteca e comenta se você quer a parte dois! |
+
+**Legenda:** 🥊 O soco mais rápido do oceano: 80 km/h em 3 milésimos de segundo. E ele ainda vê cores que a gente nem imagina 👇
+
+**Hashtags:** #curiosidades #vocesabia #oceano #animais #ciencia
+
+**Fontes:**
+- https://www.nationalgeographic.com/science/article/the-mantis-shrimp-has-the-worlds-fastest-punch
+- https://doi.org/10.1038/428819a
+
+---
+
+## #14: O coração que bate 2 vezes por minuto
+
+**Arquivo:** `saida/14-coracao-baleia-azul/14-coracao-baleia-azul.mp4` · **Duração:** 46 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.3 s | Esse coração pode bater só 2 vezes por minuto | Esse coração pode bater só duas vezes por minuto. |
+| 2 | 4.3–8.1 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Já deixa o like aí, que vem coisa doida! |
+| 3 | 8.1–12.8 s | É o da baleia-azul, o maior animal vivo do planeta | É o coração da baleia-azul, o maior animal vivo do planeta. |
+| 4 | 12.8–20.3 s | Em 2019, cientistas grudaram um sensor com ventosas numa baleia _(e mediram o coração dela pela primeira vez)_ | Em 2019, cientistas grudaram um sensor com ventosas numa baleia e mediram o coração dela pela primeira vez. |
+| 5 | 20.3–26.5 s | **2** batidas por minuto _(no fundo do mergulho, para economizar oxigênio)_ | No fundo do mergulho, ele bateu só duas vezes por minuto, para economizar oxigênio. |
+| 6 | 26.5–32.1 s | **37** batidas por minuto _(na superfície, quando ela volta para respirar)_ | Na superfície, quando ela volta para respirar, chega a 37 batidas. |
+| 7 | 32.1–39.7 s | Os cientistas acham que esse coração já está no limite _(talvez por isso nenhum animal tenha ficado maior)_ | E os cientistas acham que esse coração já está no limite. Talvez por isso nenhum animal tenha ficado maior. |
+| 8 | 39.7–46.3 s | Segue o @sinapoteca! _(E comenta 🐋 se você ficou impressionado)_ | Segue o perfil Sinapoteca e comenta se você ficou impressionado! |
+
+**Legenda:** 🐋 O coração da baleia-azul pode bater só 2 vezes por minuto! Cientistas mediram pela primeira vez em 2019 👇
+
+**Hashtags:** #curiosidades #vocesabia #baleia #oceano #animais
+
+**Fontes:**
+- https://news.stanford.edu/stories/2019/11/first-ever-recording-blue-whales-heart-rate
+- https://www.sciencedaily.com/releases/2019/11/191125173450.htm
+
+---
+
+## #15: Um dos lugares mais secos da Terra fica na Antártida
+
+**Arquivo:** `saida/15-vales-secos-antartida/15-vales-secos-antartida.mp4` · **Duração:** 45 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.2 s | Um dos lugares mais secos da Terra fica… na Antártida | Um dos lugares mais secos da Terra fica na Antártida. |
+| 2 | 4.2–8.2 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Antes de continuar, já deixa o seu like! |
+| 3 | 8.2–13.8 s | Os Vales Secos de McMurdo _(a maior região sem gelo do continente)_ | São os Vales Secos de McMurdo, a maior região sem gelo do continente. |
+| 4 | 13.8–19.9 s | **320 km/h** ventos _(que esquentam ao descer e secam tudo)_ | Lá, ventos de até 320 quilômetros por hora esquentam ao descer e secam tudo. |
+| 5 | 19.9–26.7 s | Dizem que não chove lá há 2 milhões de anos _(mas os cientistas acham isso exagero 😅)_ | Dizem que não chove lá há 2 milhões de anos. Mas os cientistas acham isso exagero. |
+| 6 | 26.7–31.6 s | Mesmo assim, existe vida: micróbios que aguentam o extremo | Mesmo assim, existe vida: micróbios que aguentam o extremo. |
+| 7 | 31.6–38.2 s | É um dos lugares da Terra mais parecidos com Marte _(e ajuda a ciência a estudar o planeta vermelho)_ | É um dos lugares da Terra mais parecidos com Marte, e ajuda a ciência a estudar o planeta vermelho. |
+| 8 | 38.2–44.9 s | Segue o @sinapoteca! _(E comenta: você aguentaria morar lá? 🥶)_ | Segue o perfil Sinapoteca e comenta: você aguentaria morar lá? |
+
+**Legenda:** 🥶 Na Antártida existe um lugar quase sem gelo e sem neve, e ele parece Marte. Você aguentaria? 👇
+
+**Hashtags:** #curiosidades #vocesabia #antartida #ciencia #planeta
+
+**Fontes:**
+- https://en.wikipedia.org/wiki/McMurdo_Dry_Valleys
+- https://www.atlasobscura.com/places/mcmurdo-dry-valleys
+
+---
+
+## #16: Corvos nunca esquecem um rosto
+
+**Arquivo:** `saida/16-corvos-rancor/16-corvos-rancor.mp4` · **Duração:** 43 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.5 s | Se você irritar um corvo, ele nunca esquece o seu rosto | Se você irritar um corvo, ele nunca esquece o seu rosto. |
+| 2 | 4.5–9.0 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Deixa o seu like pra ajudar a trazer mais curiosidades! |
+| 3 | 9.0–14.6 s | Cientistas nos EUA usaram uma máscara para capturar alguns corvos | Cientistas nos Estados Unidos usaram uma máscara para capturar alguns corvos. |
+| 4 | 14.6–19.2 s | Depois, quem usava aquela máscara era atacado aos gritos | Depois, quem usava aquela máscara era atacado aos gritos. |
+| 5 | 19.2–26.0 s | Até corvos que nunca foram capturados passaram a atacar _(eles aprenderam com os outros)_ | Até corvos que nunca foram capturados passaram a atacar. Eles aprenderam com os outros. |
+| 6 | 26.0–30.3 s | **5** anos depois _(e a memória continuava firme)_ | Cinco anos depois, a memória continuava firme. |
+| 7 | 30.3–35.7 s | Já uma máscara "neutra" era ignorada _(o que importava era o rosto)_ | Já uma máscara neutra era ignorada. O que importava era o rosto. |
+| 8 | 35.7–42.6 s | Segue o @sinapoteca! _(E comenta 🐦 se você já foi atacado por um pássaro)_ | Segue o perfil Sinapoteca e comenta se você já foi atacado por um pássaro! |
+
+**Legenda:** 🐦 Corvos guardam rancor: lembram do seu rosto por anos e ainda ensinam os outros a te odiar 😂 Já foi atacado? 👇
+
+**Hashtags:** #curiosidades #vocesabia #corvo #animais #ciencia
+
+**Fontes:**
+- https://www.nwf.org/Magazines/National-Wildlife/2013/DecJan/Animals/Crows-Recognizing-Faces
+- https://www.npr.org/2020/10/23/927088859/crows-are-they-scary-or-just-super-smart
+
+---
+
+## #17: A Grande Muralha não é visível do espaço
+
+**Arquivo:** `saida/17-grande-muralha-espaco/17-grande-muralha-espaco.mp4` · **Duração:** 41 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.0 s | A Grande Muralha da China não dá pra ver do espaço | A Grande Muralha da China não dá pra ver do espaço. |
+| 2 | 4.0–7.9 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Já deixa o like aí, que vem coisa doida! |
+| 3 | 7.9–15.2 s | O mito diz que é a única obra humana visível da Lua _(mas da Lua não dá pra ver obra humana nenhuma)_ | O mito diz que é a única obra humana visível da Lua. Mas da Lua não dá pra ver obra humana nenhuma. |
+| 4 | 15.2–23.1 s | Em 2003, o primeiro astronauta chinês procurou… e não viu _("Não vi a nossa Grande Muralha", disse Yang Liwei)_ | Em 2003, o primeiro astronauta chinês procurou e não viu. Ele disse: não vi a nossa Grande Muralha. |
+| 5 | 23.1–27.8 s | O motivo: ela é estreita e tem quase a mesma cor do terreno | O motivo: ela é estreita e tem quase a mesma cor do terreno. |
+| 6 | 27.8–33.8 s | Ela só aparece em fotos com zoom _(como uma tirada da Estação Espacial em 2004)_ | Ela só aparece em fotos com zoom, como uma tirada da Estação Espacial em 2004. |
+| 7 | 33.8–40.6 s | Segue o @sinapoteca! _(E comenta outro mito que você acreditava 👇)_ | Segue o perfil Sinapoteca e comenta outro mito que você acreditava! |
+
+**Legenda:** 🧱🚀 A Grande Muralha NÃO é visível do espaço a olho nu. Até o primeiro astronauta chinês confirmou! Qual mito você acreditava? 👇
+
+**Hashtags:** #curiosidades #vocesabia #china #espaco #mitos
+
+**Fontes:**
+- https://www.nasa.gov/wp-content/uploads/static/history/PDFs/great_wall_less_great_from_space.pdf
+- https://www.scientificamerican.com/article/is-chinas-great-wall-visible-from-space/
+
+---
+
+## #18: Napoleão não era baixinho
+
+**Arquivo:** `saida/18-napoleao-baixinho/18-napoleao-baixinho.mp4` · **Duração:** 45 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–3.0 s | Napoleão não era baixinho | Napoleão não era baixinho. |
+| 2 | 3.0–7.0 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Antes de continuar, já deixa o seu like! |
+| 3 | 7.0–15.8 s | Na morte, anotaram: 5 pés e 2 polegadas _(mas eram polegadas francesas, maiores que as inglesas)_ | Quando ele morreu, anotaram: cinco pés e duas polegadas. Mas eram polegadas francesas, maiores que as inglesas. |
+| 4 | 15.8–21.1 s | **1,69 m** de altura _(convertendo para as medidas de hoje)_ | Convertendo para as medidas de hoje, dá cerca de um metro e sessenta e nove. |
+| 5 | 21.1–28.7 s | O francês médio da época tinha cerca de 1,65 m _(ele estava na média, ou até acima)_ | O francês médio da época tinha cerca de um metro e sessenta e cinco. Ele estava na média, ou até acima. |
+| 6 | 28.7–34.1 s | O mito veio de charges britânicas _(que o desenhavam minúsculo, de propósito)_ | O mito veio de charges britânicas, que o desenhavam minúsculo de propósito. |
+| 7 | 34.1–38.4 s | E virou até expressão: o "complexo de Napoleão" | E virou até expressão: o complexo de Napoleão. |
+| 8 | 38.4–44.7 s | Segue o @sinapoteca! _(E comenta outro mito da história 👇)_ | Segue o perfil Sinapoteca e comenta outro mito da história! |
+
+**Legenda:** 🎩 Napoleão NÃO era baixinho: o mito nasceu de uma confusão de medidas e de charges britânicas. Sabia? 👇
+
+**Hashtags:** #curiosidades #vocesabia #historia #napoleao #mitos
+
+**Fontes:**
+- https://www.nationalgeographic.com/history/article/napoleon-complex-height-discrimination-men-history
+- https://www.thecollector.com/how-tall-was-napoleon
+
+---
+
+## #19: Há mais árvores na Terra que estrelas na galáxia
+
+**Arquivo:** `saida/19-arvores-estrelas/19-arvores-estrelas.mp4` · **Duração:** 41 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–4.5 s | Existem mais árvores na Terra do que estrelas na Via Láctea | Existem mais árvores na Terra do que estrelas na Via Láctea. |
+| 2 | 4.5–9.0 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Deixa o seu like pra ajudar a trazer mais curiosidades! |
+| 3 | 9.0–14.4 s | **3 trilhões** de árvores _(estimativa de um estudo publicado em 2015)_ | Um estudo de 2015 estimou cerca de 3 trilhões de árvores no planeta. |
+| 4 | 14.4–19.6 s | **100 a 400 bi** de estrelas _(é o que se estima para a nossa galáxia)_ | Já a nossa galáxia tem algo entre 100 e 400 bilhões de estrelas. |
+| 5 | 19.6–23.8 s | Dá cerca de 400 árvores para cada pessoa | Dá cerca de 400 árvores para cada pessoa. |
+| 6 | 23.8–29.1 s | Mas desde o início da civilização, perdemos quase metade delas | Mas desde o início da civilização, perdemos quase metade delas. |
+| 7 | 29.1–34.0 s | Hoje, cerca de 15 bilhões de árvores são cortadas por ano | E hoje, cerca de 15 bilhões de árvores são cortadas por ano. |
+| 8 | 34.0–40.7 s | Segue o @sinapoteca! _(E comenta 🌳 se você planta ou já plantou uma árvore)_ | Segue o perfil Sinapoteca e comenta se você já plantou uma árvore! |
+
+**Legenda:** 🌳✨ A Terra tem mais árvores do que estrelas na Via Láctea: cerca de 3 trilhões! Mas já perdemos quase metade 😔 👇
+
+**Hashtags:** #curiosidades #vocesabia #natureza #arvores #universo
+
+**Fontes:**
+- https://www.nature.com/articles/525170a
+- https://environment.yale.edu/news/article/Yale-study-reveals-there-are-3-trillion-trees-on-earth
+
+---
+
+## #20: O maior ser vivo do mundo é um fungo
+
+**Arquivo:** `saida/20-maior-ser-vivo-fungo/20-maior-ser-vivo-fungo.mp4` · **Duração:** 42 s
+
+| # | Tempo | Na tela | Narração |
+|---|---|---|---|
+| 1 | 0.0–5.2 s | O maior ser vivo do mundo não é a baleia. É um fungo | O maior ser vivo do mundo não é a baleia. É um fungo. |
+| 2 | 5.2–9.0 s | Já deixa o seu like _(pra ajudar a trazer mais curiosidades)_ | Já deixa o like aí, que vem coisa doida! |
+| 3 | 9.0–15.3 s | Ele vive numa floresta do Oregon, nos EUA, escondido debaixo da terra | Ele vive numa floresta do Oregon, nos Estados Unidos, escondido debaixo da terra. |
+| 4 | 15.3–21.9 s | **9,6 km²** de área _(mais de 1.300 campos de futebol)_ | Ocupa quase 10 quilômetros quadrados. Mais de 1.300 campos de futebol. |
+| 5 | 21.9–26.4 s | É um único organismo: testes de DNA confirmaram | E é um único organismo: testes de DNA confirmaram. |
+| 6 | 26.4–30.1 s | Pode ter até 8 mil anos _(as estimativas vão de 2 a 8 mil anos)_ | Ele pode ter até 8 mil anos de idade. |
+| 7 | 30.1–34.6 s | Ele cresce até 1 metro por ano… e mata árvores pelo caminho | E cresce até um metro por ano, matando árvores pelo caminho. |
+| 8 | 34.6–42.0 s | Segue o @sinapoteca! _(E comenta 🍄 se você quer mais bizarrices da natureza)_ | Segue o perfil Sinapoteca e comenta se você quer mais bizarrices da natureza! |
+
+**Legenda:** 🍄 O maior ser vivo do mundo é um fungo do tamanho de 1.300 campos de futebol, e pode ter 8 mil anos! 👇
+
+**Hashtags:** #curiosidades #vocesabia #fungo #natureza #ciencia
+
+**Fontes:**
+- https://www.scientificamerican.com/article/strange-but-true-largest-organism-is-fungus/
+- https://www.oregonencyclopedia.org/articles/humongous-fungus-armillaria-ostoyae/
 
 ---
 

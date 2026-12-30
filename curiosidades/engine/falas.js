@@ -117,4 +117,5 @@ for (const id in FALAS) {
   FALAS[id].splice(1, 0, LIKE[id % 3]);
   FALAS[id][FALAS[id].length - 1] = CTA_FALA[id];
 }
+Object.assign(FALAS, typeof FALAS2 !== "undefined" ? FALAS2 : require("./data2.js").FALAS2);
 if (typeof module !== "undefined") module.exports = { FALAS };
