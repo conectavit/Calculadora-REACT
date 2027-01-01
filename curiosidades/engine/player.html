@@ -90,7 +90,7 @@
   <div id="scenes"></div>
   <div id="grain"></div>
   <div id="vig"></div>
-  <div id="top"><div id="bars"></div><div id="badge"><b></b>VOCÊ SABIA? <span id="num"></span></div></div>
+  <div id="top"><div id="bars"></div><div id="badge"><b></b>VOCÊ SABIA?</div></div>
 </div>
 <script src="voz/durs.js"></script>
 <script src="data2.js"></script>
@@ -106,7 +106,7 @@ const TOTAL = SC.reduce((s, c) => s + c.dur, 0);
 const stage = document.getElementById("stage");
 stage.style.setProperty("--a", V.tema.a); stage.style.setProperty("--b", V.tema.b);
 stage.style.setProperty("--acc", V.tema.acc); stage.style.setProperty("--acc2", V.tema.acc2);
-document.getElementById("num").textContent = "#" + String(V.id).padStart(2, "0");
+// (sem número do vídeo no selo)
 if (V.id > 10) document.getElementById("badge").insertAdjacentHTML("beforeend", `<i style="font-style:normal;opacity:.75;font-weight:700">· ${HANDLE}</i>`);
 
 // ---------- helpers
